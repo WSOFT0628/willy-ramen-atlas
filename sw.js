@@ -1,7 +1,7 @@
 // 拉麵手帖 service worker：先連網路，離線時用上次快取的版本。
-const VERSION = 'ramen-atlas-1.5.0';
+const VERSION = 'ramen-atlas-1.5.1';
 const SHELL = [
-  './', './index.html', './styles.css?v=1.5.0', './online-info.js?v=1.5.0', './preferences.js?v=1.5.0', './features.js?v=1.5.0',
+  './', './index.html', './styles.css?v=1.5.0', './online-info.js?v=1.5.0', './preferences.js?v=1.5.1', './features.js?v=1.5.0',
   './data/stores.json', './data/logo-catalog.json', './manifest.webmanifest', './icons/icon-192.png',
   'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css', 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js',
   'https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css', 'https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js',
