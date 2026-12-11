@@ -38,7 +38,8 @@ a{color:var(--indigo-3)}
 .noren::after{content:"";position:absolute;left:0;right:0;bottom:0;height:30px;background:linear-gradient(90deg,transparent calc(33.333% - 2px),var(--indigo) calc(33.333% - 2px) calc(33.333% + 2px),transparent calc(33.333% + 2px) calc(66.666% - 2px),var(--indigo) calc(66.666% - 2px) calc(66.666% + 2px),transparent calc(66.666% + 2px))}
 .brand{display:flex;align-items:center;gap:12px}
 .brandmark{width:42px;height:42px;border-radius:50%;background:#fff;color:var(--indigo);display:grid;place-items:center;font:700 23px/1 var(--serif);flex-shrink:0}
-.brand strong{font:700 25px/1.2 var(--serif);letter-spacing:.14em}
+.brand strong{font:700 25px/1.2 var(--serif);letter-spacing:.14em;white-space:nowrap}
+.leaflet-tile-pane{filter:saturate(.55) contrast(.95)}
 .stats{display:flex;justify-content:space-between;margin-top:20px}
 .stats div{display:flex;flex-direction:column;align-items:center;flex:1}
 .stats b{font:700 22px/1.1 var(--serif);color:#fff}
@@ -215,6 +216,7 @@ label{font-size:13.5px;display:flex;flex-direction:column;gap:6px;color:#424a58}
 /* ── Medium screens ──────────────────────────────── */
 @media(max-width:1200px) and (min-width:801px){
   :root{--side:200px;--listw:320px}
+  .brand strong{font-size:21px;letter-spacing:.08em}
   .secondary-action{display:none}
   .actions .label{display:none}
   .actions .primary{width:40px;padding:0;font-size:18px}
