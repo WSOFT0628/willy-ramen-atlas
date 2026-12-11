@@ -213,7 +213,16 @@ label{font-size:13.5px;display:flex;flex-direction:column;gap:6px;color:#424a58}
 
 #toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);z-index:3000;background:var(--indigo);color:#fff;border-radius:22px;padding:10px 20px;display:none;max-width:90vw;font-size:14px;box-shadow:0 8px 24px #1e2b4740}
 
+/* ── Collapsible list (desktop) ─────────────────── */
+.listtoggle svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6}
+body.list-collapsed .listtoggle{background:var(--indigo);color:#fff}
+@media(min-width:801px){
+  body.list-collapsed .workspace{grid-template-columns:0 minmax(0,1fr)}
+  body.list-collapsed .list{visibility:hidden;border:0}
+}
+
 /* ── Medium screens ──────────────────────────────── */
+@media(max-width:1440px) and (min-width:1201px){:root{--side:212px;--listw:340px}}
 @media(max-width:1200px) and (min-width:801px){
   :root{--side:200px;--listw:320px}
   .brand strong{font-size:21px;letter-spacing:.08em}
@@ -251,6 +260,7 @@ label{font-size:13.5px;display:flex;flex-direction:column;gap:6px;color:#424a58}
   .mobileviews .chosen{background:#fff;color:var(--indigo)}
   #mobileCount{font-weight:400;opacity:.7;font-size:12px}
   .mapbar{left:10px;top:10px}
+  .listtoggle{display:none!important}
   .mapbar button{font-size:12.5px;padding:7px 11px}
   .legend{display:none}
   .leaflet-control-zoom{display:none}
